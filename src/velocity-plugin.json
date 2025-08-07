@@ -1,0 +1,10 @@
+{
+  "id": "alwaysonline",
+  "name": "AlwaysOnline",
+  "version": "6.1",
+  "authors": ["Johnnywoof"],
+  "main": "me.johnnywoof.ao.velocity.VelocityLoader",
+  "dependencies": [],
+  "url": "http://www.spigotmc.org/resources/alwaysonline.820/",
+  "description": "Keep your server joinable when Mojang session servers are down."
+}
